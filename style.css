@@ -49,5 +49,42 @@ body {
     width: 300px;
     height: auto;
     border-radius: 10px;
+    margin: 25px;
+}
+
+.information {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
     margin: 20px;
+}
+
+.info-text-main {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: center;
+}
+
+.cube {
+    margin: 15px;
+    flex: 1;
+    justify-content: space-evenly;
+    width: 300px;
+    height: 300px;
+}
+
+.info-text {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+
+.information img {
+    background-size: contain;
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    margin: auto;
+    display: flex;
 }
