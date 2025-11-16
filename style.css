@@ -1,0 +1,53 @@
+body {
+    font-family: Roboto, sans-serif;
+    margin: 0;
+}
+
+.header {
+    font-size: 24px;
+    font-weight: 900;
+    color: #F9FAF8;
+    background-color: #1F2937;
+    padding: 15px;
+
+}
+
+.container {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+    padding: 13px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.sub-text {
+    font-size: 24px;
+    color: #E5E7EB;
+    margin-bottom: 10px;
+}
+
+.button {
+    font-size: 36px;
+    background-color: #3882F6;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #1F2937;
+}
+
+.content img {
+    background-size: contain;
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    margin: 20px;
+}
