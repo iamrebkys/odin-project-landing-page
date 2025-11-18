@@ -8,8 +8,7 @@ body {
     font-weight: 900;
     color: #F9FAF8;
     background-color: #1F2937;
-    padding: 15px;
-
+    padding: 15px 15px 15px 30px;
 }
 
 .container {
@@ -33,7 +32,7 @@ body {
     font-size: 36px;
     background-color: #3882F6;
     border-radius: 10px;
-    padding: 10px;
+    padding: 10px 15px 10px 15px;
 }
 
 .content {
@@ -56,35 +55,77 @@ body {
     display: flex;
     flex-direction: row;
     align-items: center;
-    margin: 20px;
+    justify-content: center;
+    margin: 10px 20px 40px 20px;
+    height: 550px;
 }
 
 .info-text-main {
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
+    padding-top: 10px;
     text-align: center;
 }
 
 .cube {
-    margin: 15px;
+    margin: 10px;
     flex: 1;
+    display: flex;
+    flex-direction: column;
     justify-content: space-evenly;
-    width: 300px;
-    height: 300px;
+    align-items: center;
+    height: 500px;
 }
 
 .info-text {
     display: flex;
     justify-content: center;
     margin: 10px;
+    font-size: 24px;
+    font-weight: 700;
 }
 
 .information img {
     background-size: contain;
-    width: 200px;
+    width: 300px;
     height: auto;
     border-radius: 10px;
-    margin: auto;
     display: flex;
+    margin-bottom: 10px;
+}
+
+.simple-recipe {
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.recipe-text {
+    font-weight: 900;
+}
+
+li {
+    margin: 10px 0;
+}
+
+.credits {
+    text-align: center;
+    margin: 20px;
+    font-size: 24px;
+}
+
+.footer {
+    font-size: 18px;
+    color: #F9FAF8;
+    background-color: #1F2937;
+    text-align: center;
+    padding: 20px;
 }
